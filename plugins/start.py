@@ -5,7 +5,7 @@ from pyrogram.types import Message, InlineKeyboardMarkup, InlineKeyboardButton
 
 # --- Configuration ---
 # မင်းသတ်မှတ်ထားတဲ့ ပုံ Link
-DEFAULT_PHOTO = "https://files.catbox.moe/onc6xg.jpg" 
+DEFAULT_PHOTO = "https://files.catbox.moe/jebxwm.jpg" 
 WELCOME_STICKER = "CAACAgUAAxkBAAIe72mqfmL7cPOdiA5TOr6Gsih09cVTAALgGQACfA2YVRl1rlBfNwT5HgQ"
 
 @Client.on_message(filters.command("start") & filters.private)
@@ -46,12 +46,12 @@ async def start_cmd(client: Client, message: Message):
 
     buttons = InlineKeyboardMarkup([
         [
-            InlineKeyboardButton("𝘾𝙝𝙖𝙣𝙣𝙚𝙡 📢", url="https://t.me/myanmarbot_music"),
-            InlineKeyboardButton("𝘿𝙚𝙫𝙚𝙡𝙤𝙥𝙚𝙧 👨‍💻", url="tg://resolve?domain=cores_999&text=𝙃𝙚𝙮𝙃𝙚𝙡𝙡𝙤")
+            InlineKeyboardButton("𝘾𝙝𝙖𝙣𝙣𝙚𝙡 📢", url="https://t.me/Myanmar_MatchPost"),
+            InlineKeyboardButton("𝘿𝙚𝙫𝙚𝙡𝙤𝙥𝙚𝙧 👨‍💻", url="https://t.me/global_Van")
         ],
         [
-            InlineKeyboardButton("𝙎𝙪𝙥𝙥𝙤𝙧𝙩 👥", url="https://t.me/myanmar_music_bot2027"),
-            InlineKeyboardButton("🪩 𝙐𝙥𝙙𝙖𝙩𝙚", url="https://t.me/myanmarbot_music/53")
+            InlineKeyboardButton("𝙎𝙪𝙥𝙥𝙤𝙧𝙩 👥", url="https://t.me/+wiIx643Mt8xiY2M9"),
+            InlineKeyboardButton("🪩 𝙐𝙥𝙙𝙖𝙩𝙚", url="https://t.me/Vannisonly4Sui")
         ],
         [
             InlineKeyboardButton("Add Me To Your Group ➕", url=f"https://t.me/{client.me.username}?startgroup=true")
