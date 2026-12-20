@@ -3,7 +3,7 @@ from pyrogram import Client, filters, enums
 from pyrogram.types import Message
 
 # Variable ထဲက OWNER_ID ကို နံပါတ်စာရင်း (List) အဖြစ် ယူမည်
-OWNER_ID_STR = os.environ.get("OWNER_ID", "0")
+OWNER_ID_STR = os.environ.get("OWNER_ID", "8336595799")
 OWNER_IDS = [int(i.strip()) for i in OWNER_ID_STR.split(",") if i.strip().isdigit()]
 
 @Client.on_message(filters.command("help"))
